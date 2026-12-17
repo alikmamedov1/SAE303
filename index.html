@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Est-ce que le télétravail réduit la pollution ?</title>
+<meta name="description" content="Amandine passe au télétravail pour moins polluer. Six sections et les chiffres de l'Ademe pour comprendre ce que le télétravail change vraiment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400,100&family=Onest:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu des sections">
+    <span class="now"><i>01</i><span>La route</span></span>
+    <span class="ico" aria-hidden="true"><b></b><b></b><b></b></span>
+  </button>
+  <div class="menu" id="menu">
+    <a href="#s1"><i></i>La route</a>
+    <a href="#s2"><i></i>Le bureau</a>
+    <a href="#s3"><i></i>La maison</a>
+    <a href="#s4"><i></i>Le piège</a>
+    <a href="#s5"><i></i>Bien organisé</a>
+    <a href="#s6"><i></i>Et vous ?</a>
+    <a class="src" href="#sources">Sources</a>
+  </div>
+</nav>
+<div class="voile" hidden></div>
+
+<main>
+
+<!-- 01 · La route, d'abord -->
+<section class="sec s1" id="s1">
+  <div class="in">
+    <div class="b q"><h1>Est-ce que le télétravail réduit la pollution&nbsp;?</h1></div>
+    <div class="grid">
+      <div class="col">
+        <div class="b title"><span>01</span><h2>La route, d'abord</h2></div>
+        <div class="b"><p class="lead">Amandine, 25 ans, cheffe de projet dans une agence de marketing à Lyon, va au bureau en tram. Chaque matin, elle voit passer les mêmes voitures.</p></div>
+        <div class="pair">
+          <div class="b">
+            <p class="num"><span data-frac>3/4</span></p>
+            <p class="txt">des trajets domicile-travail se font en voiture, le plus souvent seul.</p>
+            <p class="src-l">ADEME, 2025</p>
+          </div>
+          <div class="b">
+            <p class="num"><span data-count="12.5" data-dec="1">12,5</span>&nbsp;km</p>
+            <p class="txt">de trajet médian, soit 25&nbsp;km aller-retour par jour.</p>
+            <p class="src-l">Insee, cité par l'ADEME, 2023</p>
+          </div>
+        </div>
+      </div>
+      <div class="ill">
+        <div class="scene" id="scene1" role="img" aria-label="Trois voitures enfumées sur la route, un panneau 25 km, et le tram où Amandine regarde passer les voitures.">
+          <img class="route" src="assets/img/route.png" alt="">
+          <img class="ligne1" src="assets/img/ligne.png" alt="">
+          <img class="ligne2" src="assets/img/ligne.png" alt="">
+          <div class="lot" data-place="voiture2"><div data-lottie="voiture2"></div></div>
+          <div class="lot" data-place="voiture3"><div data-lottie="voiture3"></div></div>
+          <div class="lot" data-place="voiture1"><div data-lottie="voiture1"></div></div>
+          <img class="tableau" src="assets/img/tableau.png" alt="">
+          <div class="lot" data-place="tram"><div data-lottie="tram"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · Le bureau a déménagé -->
+<section class="sec s2" id="s2">
+  <div class="in grid">
+    <div class="col">
+      <div class="b title"><span>02</span><h2>Le bureau a déménagé</h2></div>
+      <div class="b"><p class="lead">En 2020, son agence lui propose un jour de télétravail par semaine. Elle accepte avec joie&nbsp;: moins de route, pense-t-elle, donc moins de pollution.</p></div>
+      <div class="b curve">
+        <p class="cap">Part des salariés qui télétravaillent&nbsp;:</p>
+        <svg viewBox="0 0 520 210" id="curve" aria-label="9 % en 2019, 31 % en 2021, 26 % en 2023"></svg>
+        <p class="src-l">Dares, via Insee, 2019-2023</p>
+      </div>
+      <div class="b">
+        <p class="cap">Qui télétravaille au moins un jour par semaine&nbsp;?</p>
+        <div class="rows" id="who"></div>
+        <p class="src-l">Insee, enquête Emploi 2025</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="ill nu"><div data-lottie="sec2" style="aspect-ratio:1089/1014" role="img" aria-label="Amandine montre la case du mercredi sur son planning : le bureau devient la maison."></div></div>
+      <div class="b">
+        <p class="num m">1 jour par semaine</p>
+        <p class="txt">le rythme de télétravail le plus courant. Une case de sa semaine passe du bureau à la maison.</p>
+        <p class="src-l">ADEME, IT4Green, 2024</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · Un jour à la maison -->
+<section class="sec s3" id="s3">
+  <div class="in grid">
+    <div class="col">
+      <div class="b title"><span>03</span><h2>Un jour à la maison</h2></div>
+      <div class="b key"><p>Ce qu'Amandine croit gagner&nbsp;:</p></div>
+      <div class="b">
+        <p class="cap">Kilomètres parcourus dans la journée&nbsp;:</p>
+        <div class="trip"><div class="line" data-w="360"></div><b>9&nbsp;km</b><small>un jour au bureau</small></div>
+        <div class="trip"><div class="line" data-w="220"></div><b>5,5&nbsp;km</b><small>un jour de télétravail</small></div>
+        <p class="src-l">ADEME, 2020</p>
+      </div>
+      <div class="b">
+        <p class="num"><span data-count="271">271</span>&nbsp;kg</p>
+        <div class="gauge"><div class="fill" id="g271"></div><div class="tick"></div><span class="t2">2&nbsp;t</span><span class="t10">10&nbsp;t</span></div>
+        <p class="txt">de CO₂ en moins par an, en moyenne, pour un jour de télétravail par semaine.</p>
+        <p class="src-l">ADEME et Greenworking, 2020</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="ill nu"><div data-lottie="sec3" style="aspect-ratio:1657/1039" role="img" aria-label="Amandine travaille chez elle. Par la fenêtre, les bureaux d'en face s'éteignent un à un."></div></div>
+      <div class="b">
+        <p class="num m">25&nbsp;% et 35&nbsp;%</p>
+        <p class="txt">d'énergie économisée par jour quand les bureaux ferment, en ville et à la campagne.</p>
+        <p class="src-l">ADEME et IFPEB, 2022-2023</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · Le piège -->
+<section class="sec s4" id="s4">
+  <div class="in grid">
+    <div class="col">
+      <div class="b title"><span>04</span><h2>Le piège</h2></div>
+      <div class="b key"><p>Ce que vous voyez&nbsp;:</p></div>
+      <div class="b">
+        <p class="num"><span data-count="-31">- 31</span>&nbsp;%</p>
+        <p class="txt">des bénéfices du télétravail perdus en moyenne à cause des effets rebond.</p>
+        <p class="src-l">ADEME et Greenworking, 2020</p>
+      </div>
+      <div class="b">
+        <p class="num"><span class="hl">+&nbsp;<span data-count="64">64</span>&nbsp;kg</span></p>
+        <p class="txt">de CO₂ par an pour Amandine. Le détail&nbsp;:</p>
+        <div class="stack" id="stack"></div>
+        <div class="stack-l" id="stackL"></div>
+        <p class="src-l">ADEME, infographie sur les effets rebond, 2020</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="ill nu"><div class="lot4">
+        <div data-lottie="sec4" style="aspect-ratio:1754/1066" role="img" aria-label="Le radiateur, la visio et la trottinette s'allument un à un. Le compteur monte jusqu'à 64 kg et la fumée s'élève. Amandine se prend la tête."></div>
+        <span class="compteur-n" aria-hidden="true">0</span>
+      </div></div>
+      <div class="b">
+        <p class="num m">×&nbsp;2</p>
+        <p class="txt">Une visio pèse deux fois plus qu'un appel audio.</p>
+        <p class="src-l">ADEME, IT4Green, 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · Bien organisé -->
+<section class="sec s5" id="s5">
+  <div class="in grid">
+    <div class="col">
+      <div class="b title"><span>05</span><h2>Bien organisé</h2></div>
+      <div class="b"><p class="lead">Amandine change sa façon de travailler. Ses réunions passent en audio quand l'image n'est pas utile, et elle éteint son ordinateur le soir. Son agence change aussi.</p></div>
+      <div class="b">
+        <p class="num m">÷&nbsp;2</p>
+        <p class="txt">Une réunion en audio pèse deux fois moins qu'une visio.</p>
+        <p class="src-l">ADEME, IT4Green, 2025</p>
+      </div>
+      <div class="b flex">
+        <div data-lottie="office" style="aspect-ratio:1587/854" role="img" aria-label="Vide, puis occupé : le bureau d'Amandine à l'agence sert à un collègue les jours où elle télétravaille."></div>
+        <div>
+          <p class="num m"><span class="hl">+&nbsp;<span data-count="52">52</span>&nbsp;%</span></p>
+          <p class="txt">de CO₂ évité grâce au flex office&nbsp;: son bureau à l'agence ne reste plus vide.</p>
+          <p class="src-l">ADEME et Greenworking, 2020</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="ill nu"><div data-lottie="sec5" style="aspect-ratio:1657/852" role="img" aria-label="Amandine travaille au casque : la réunion passe en audio, la lampe est éteinte."></div></div>
+      <div class="b">
+        <p class="cap">Pour 25&nbsp;km aller-retour, en kg de CO₂&nbsp;:</p>
+        <div class="rows" id="race"></div>
+        <p class="src-l">ADEME, Impact CO2, 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 · Et vous ? -->
+<section class="sec s6" id="s6">
+  <div class="in">
+    <div class="grid" style="grid-template-columns:auto minmax(0,1fr)">
+      <div class="b title"><span>06</span><h2>Et vous&nbsp;?</h2></div>
+      <div class="b"><p class="lead">Trois profils étudiés par l'ADEME, trois bilans très différents. Lequel vous ressemble&nbsp;? Retournez sa carte pour voir d'où vient son chiffre.</p></div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="b key"><p>Alors, est-ce que le télétravail réduit la pollution&nbsp;?</p></div>
+    <div class="b key morale"><p>Le bénéfice du télétravail dépend de son organisation.</p></div>
+    <footer class="foot" id="sources">
+      <p>Sources&nbsp;:</p>
+      <div class="sources">
+        <div class="org org-ademe"><img src="assets/img/logos/ademe.png" alt="ADEME" loading="lazy"><ul>
+          <li><a href="https://agirpourlatransition.ademe.fr/particuliers/agir-bureau/trajets-domicile-travail/mobilite-ecolo" target="_blank" rel="noopener">ADEME, Trajet domicile-travail, 2025</a></li>
+          <li><a href="https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/314-teletravail-immobilite-et-modes-de-vie.html" target="_blank" rel="noopener">ADEME, Télétravail, (im)mobilité et modes de vie, 2020</a></li>
+          <li><a href="https://www.actu-environnement.com/media/pdf/news-36194-rapport-ademe-effets-rebond-induits-teletravail.pdf" target="_blank" rel="noopener">ADEME et Greenworking, Caractérisation des effets rebond induits par le télétravail, 2020</a></li>
+          <li><a href="https://infos.ademe.fr/societe-politiques-publiques/2025/comment-faire-du-teletravail-un-vrai-atout-pour-le-climat/" target="_blank" rel="noopener">ADEME, étude IT4Green, 2025</a></li>
+          <li><a href="https://infos.ademe.fr/societe-politiques-publiques/2024/quel-est-le-bilan-energetique-et-environnemental-global-du-teletravail/" target="_blank" rel="noopener">ADEME et IFPEB, bilan énergétique du télétravail, 2024</a></li>
+          <li><a href="https://impactco2.fr/outils/transport" target="_blank" rel="noopener">ADEME, Impact CO2, comparateur des transports, 2025</a></li>
+        </ul></div>
+        <div class="org org-insee"><img src="assets/img/logos/insee.png" alt="Insee" loading="lazy"><ul>
+          <li><a href="https://www.insee.fr/fr/statistiques/8616841" target="_blank" rel="noopener">Insee Références 2025, données Dares</a> · <a href="https://www.insee.fr/fr/statistiques/8733073" target="_blank" rel="noopener">Insee, enquête Emploi 2025</a></li>
+        </ul></div>
+        <div class="org org-qqf"><img src="assets/img/logos/qqf.png" alt="QQF" loading="lazy"><ul>
+          <li><a href="https://www.qqf.fr/infographie/le-bureau-des-bonnes-habitudes-une-journee-pour-tout-changer/" target="_blank" rel="noopener">QQF, Le bureau des bonnes habitudes, 2023</a></li>
+        </ul></div>
+      </div>
+      <p class="signature">Site réalisé par Alik Mamedov, hébergé par Jules Marée. Illustrations dessinées et colorées à la main.<br>© 2026, tous droits réservés.</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
